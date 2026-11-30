@@ -57,7 +57,7 @@ figcaption code,.miss code{font-size:12px;color:var(--mut)}
 footer{padding:32px 0 48px;color:var(--mut);font-size:13px}
 </style>
 <script>
-function miss(i){var d=document.createElement('div');d.className='miss';d.innerHTML='Immagine non presente nella cartella<br><code>'+i.getAttribute('src')+'</code>';i.replaceWith(d)}
+function miss(i){var s=i.getAttribute('src');if(s.indexOf('foto/')!==0){i.setAttribute('src','foto/'+s);return}var d=document.createElement('div');d.className='miss';d.innerHTML='Immagine non presente nella cartella<br><code>'+i.getAttribute('src')+'</code>';i.replaceWith(d)}
 </script>
 </head>
 <body>
@@ -70,7 +70,7 @@ function miss(i){var d=document.createElement('div');d.className='miss';d.innerH
 <h1>NEXUS</h1>
 <div class="pay">ONE CORE. MULTIPLE FORMS.</div>
 <p>Ecosistema di computing modulare basato su Raspberry Pi Compute Module 4. Un solo computer centrale, il <b>Core</b>, cambia forma agganciandosi a moduli fisici: smartphone/PDA, PDA con tastiera, laptop, desktop dock, mini PC.</p>
-<img src="JPG_fondo_scuro/01_hero_cover.jpg" alt="NEXUS Core con Phone Module sollevato" onerror="miss(this)" data-cap="Hero — Core e Phone Module">
+<img src="01_hero_cover.jpg" alt="NEXUS Core con Phone Module sollevato" onerror="miss(this)" data-cap="Hero — Core e Phone Module">
 </div>
 
 <!-- 1 -->
@@ -141,42 +141,42 @@ function miss(i){var d=document.createElement('div');d.className='miss';d.innerH
 <p class="mut">Render prodotti con modelli 3D parametrici (Blender/Cycles) generati da un unico set di quote. Clic su un’immagine per ingrandirla.</p>
 
 <h3>Ecosistema</h3><div class="g">
-<figure><img src="JPG_fondo_scuro/20_ecosistema.jpg" alt="Ecosistema NEXUS" loading="lazy" onerror="miss(this)"><figcaption><span class="m">Tutte le configurazioni</span><b>Ecosistema</b>Le sei configurazioni affiancate. Graphite per i moduli portatili, Anthracite per quelli da scrivania.</figcaption></figure>
-<figure><img src="JPG_fondo_scuro/13_vista_esplosa.jpg" alt="Vista esplosa PDA" loading="lazy" onerror="miss(this)"><figcaption><span class="m">PDA · Core interno</span><b>Vista esplosa</b>Dal basso: Keyboard, guscio posteriore con linguetta, cella Li-Po e magneti, mainboard, CM4, dissipatore in grafite, piastra frontale con NEXUS Link, Phone Module.</figcaption></figure>
-<figure><img src="JPG_fondo_scuro/22_spessori.jpg" alt="Confronto spessori" loading="lazy" onerror="miss(this)"><figcaption><span class="m">Core · Phone · Keyboard</span><b>Confronto spessori</b>Profili ortogonali: moduli singoli e pile Phone (13,5 mm) e PDA (20,5 mm).</figcaption></figure>
-<figure><img src="JPG_fondo_scuro/21_colori.jpg" alt="Varianti colore" loading="lazy" onerror="miss(this)"><figcaption><span class="m">Core · CMF</span><b>Colori</b>Graphite, Anthracite, Satin Silver; accento Deep Green su cerniera, slitta, accensione, LED.</figcaption></figure>
+<figure><img src="20_ecosistema.jpg" alt="Ecosistema NEXUS" loading="lazy" onerror="miss(this)"><figcaption><span class="m">Tutte le configurazioni</span><b>Ecosistema</b>Le sei configurazioni affiancate. Graphite per i moduli portatili, Anthracite per quelli da scrivania.</figcaption></figure>
+<figure><img src="13_vista_esplosa.jpg" alt="Vista esplosa PDA" loading="lazy" onerror="miss(this)"><figcaption><span class="m">PDA · Core interno</span><b>Vista esplosa</b>Dal basso: Keyboard, guscio posteriore con linguetta, cella Li-Po e magneti, mainboard, CM4, dissipatore in grafite, piastra frontale con NEXUS Link, Phone Module.</figcaption></figure>
+<figure><img src="22_spessori.jpg" alt="Confronto spessori" loading="lazy" onerror="miss(this)"><figcaption><span class="m">Core · Phone · Keyboard</span><b>Confronto spessori</b>Profili ortogonali: moduli singoli e pile Phone (13,5 mm) e PDA (20,5 mm).</figcaption></figure>
+<figure><img src="21_colori.jpg" alt="Varianti colore" loading="lazy" onerror="miss(this)"><figcaption><span class="m">Core · CMF</span><b>Colori</b>Graphite, Anthracite, Satin Silver; accento Deep Green su cerniera, slitta, accensione, LED.</figcaption></figure>
 </div>
 
 <h3>Core Unit</h3><div class="g">
-<figure><img src="JPG_fondo_scuro/02_core_fronte_retro.jpg" alt="Core fronte e retro" loading="lazy" onerror="miss(this)"><figcaption><span class="m">Core</span><b>Fronte e retro</b>Fronte con NEXUS Link e sedi ganci; retro con linguetta aperta.</figcaption></figure>
-<figure><img src="JPG_fondo_scuro/03_core_viste_ortogonali.jpg" alt="Core viste ortogonali" loading="lazy" onerror="miss(this)"><figcaption><span class="m">Core</span><b>Viste ortogonali</b>Fronte, retro, fianchi, bordi: USB-C ×2, slitta di blocco, LED, tasti, sedi perni tastiera.</figcaption></figure>
-<figure><img src="JPG_fondo_scuro/11_dettaglio_nexus_link.jpg" alt="Dettaglio NEXUS Link" loading="lazy" onerror="miss(this)"><figcaption><span class="m">Core · aggancio</span><b>Dettaglio NEXUS Link</b>Pad dorati 2×12, perni di centraggio, USB-C, slitta verde, LED.</figcaption></figure>
-<figure><img src="JPG_fondo_scuro/12_dettaglio_linguetta.jpg" alt="Dettaglio linguetta" loading="lazy" onerror="miss(this)"><figcaption><span class="m">Core · linguetta</span><b>Dettaglio linguetta</b>Lamina inox 1 mm nel recesso del retro, cerniera a frizione con cappucci verdi.</figcaption></figure>
+<figure><img src="02_core_fronte_retro.jpg" alt="Core fronte e retro" loading="lazy" onerror="miss(this)"><figcaption><span class="m">Core</span><b>Fronte e retro</b>Fronte con NEXUS Link e sedi ganci; retro con linguetta aperta.</figcaption></figure>
+<figure><img src="03_core_viste_ortogonali.jpg" alt="Core viste ortogonali" loading="lazy" onerror="miss(this)"><figcaption><span class="m">Core</span><b>Viste ortogonali</b>Fronte, retro, fianchi, bordi: USB-C ×2, slitta di blocco, LED, tasti, sedi perni tastiera.</figcaption></figure>
+<figure><img src="11_dettaglio_nexus_link.jpg" alt="Dettaglio NEXUS Link" loading="lazy" onerror="miss(this)"><figcaption><span class="m">Core · aggancio</span><b>Dettaglio NEXUS Link</b>Pad dorati 2×12, perni di centraggio, USB-C, slitta verde, LED.</figcaption></figure>
+<figure><img src="12_dettaglio_linguetta.jpg" alt="Dettaglio linguetta" loading="lazy" onerror="miss(this)"><figcaption><span class="m">Core · linguetta</span><b>Dettaglio linguetta</b>Lamina inox 1 mm nel recesso del retro, cerniera a frizione con cappucci verdi.</figcaption></figure>
 </div>
 
 <h3>Phone Module</h3><div class="g">
-<figure><img src="JPG_fondo_scuro/04_phone.jpg" alt="Configurazione Phone" loading="lazy" onerror="miss(this)"><figcaption><span class="m">Core + Phone</span><b>Phone</b>Portrait con UI mockup; secondo esemplare visto dal retro.</figcaption></figure>
-<figure><img src="JPG_fondo_scuro/05_phone_landscape.jpg" alt="Phone landscape" loading="lazy" onerror="miss(this)"><figcaption><span class="m">Core + Phone</span><b>Landscape su linguetta</b>Linguetta a 68°, schermo inclinato ~16°.</figcaption></figure>
-<figure><img src="JPG_fondo_scuro/06_interfaccia_aggancio.jpg" alt="Interfaccia di aggancio" loading="lazy" onerror="miss(this)"><figcaption><span class="m">Core + Phone · aggancio</span><b>Facce di accoppiamento</b>Core: pad, sedi ganci, sedi perni. Modulo: pogo pin, ganci superiori, perni Ø2.</figcaption></figure>
+<figure><img src="04_phone.jpg" alt="Configurazione Phone" loading="lazy" onerror="miss(this)"><figcaption><span class="m">Core + Phone</span><b>Phone</b>Portrait con UI mockup; secondo esemplare visto dal retro.</figcaption></figure>
+<figure><img src="05_phone_landscape.jpg" alt="Phone landscape" loading="lazy" onerror="miss(this)"><figcaption><span class="m">Core + Phone</span><b>Landscape su linguetta</b>Linguetta a 68°, schermo inclinato ~16°.</figcaption></figure>
+<figure><img src="06_interfaccia_aggancio.jpg" alt="Interfaccia di aggancio" loading="lazy" onerror="miss(this)"><figcaption><span class="m">Core + Phone · aggancio</span><b>Facce di accoppiamento</b>Core: pad, sedi ganci, sedi perni. Modulo: pogo pin, ganci superiori, perni Ø2.</figcaption></figure>
 </div>
 
 <h3>Keyboard Module e PDA</h3><div class="g">
-<figure><img src="JPG_fondo_scuro/07_keyboard.jpg" alt="Keyboard Module" loading="lazy" onerror="miss(this)"><figcaption><span class="m">Keyboard</span><b>Keyboard Module</b>37 tasti, porta USB-C sul lato corto, perni di centraggio sul telaio, Invio verde.</figcaption></figure>
-<figure><img src="JPG_fondo_scuro/08_pda_tastiera_agganciata.jpg" alt="PDA chiuso" loading="lazy" onerror="miss(this)"><figcaption><span class="m">PDA · passo 1</span><b>Tastiera agganciata</b>Stack chiuso da 20,5 mm; la tastiera forma il retro del dispositivo.</figcaption></figure>
-<figure><img src="JPG_fondo_scuro/09_pda_sgancio.jpg" alt="PDA sgancio" loading="lazy" onerror="miss(this)"><figcaption><span class="m">PDA · passo 2</span><b>Sgancio</b>La tastiera si separa dal retro del Core.</figcaption></figure>
-<figure><img src="JPG_fondo_scuro/10_pda_in_uso.jpg" alt="PDA in uso" loading="lazy" onerror="miss(this)"><figcaption><span class="m">PDA · passo 3</span><b>PDA in uso</b>Schermo in landscape sulla linguetta, tastiera collegata con cavo USB-C. Versione 4K: <code>JPG_fondo_scuro/10_pda_in_uso_4K.jpg</code></figcaption></figure>
+<figure><img src="07_keyboard.jpg" alt="Keyboard Module" loading="lazy" onerror="miss(this)"><figcaption><span class="m">Keyboard</span><b>Keyboard Module</b>37 tasti, porta USB-C sul lato corto, perni di centraggio sul telaio, Invio verde.</figcaption></figure>
+<figure><img src="08_pda_tastiera_agganciata.jpg" alt="PDA chiuso" loading="lazy" onerror="miss(this)"><figcaption><span class="m">PDA · passo 1</span><b>Tastiera agganciata</b>Stack chiuso da 20,5 mm; la tastiera forma il retro del dispositivo.</figcaption></figure>
+<figure><img src="09_pda_sgancio.jpg" alt="PDA sgancio" loading="lazy" onerror="miss(this)"><figcaption><span class="m">PDA · passo 2</span><b>Sgancio</b>La tastiera si separa dal retro del Core.</figcaption></figure>
+<figure><img src="10_pda_in_uso.jpg" alt="PDA in uso" loading="lazy" onerror="miss(this)"><figcaption><span class="m">PDA · passo 3</span><b>PDA in uso</b>Schermo in landscape sulla linguetta, tastiera collegata con cavo USB-C. Versione 4K: <code>10_pda_in_uso_4K.jpg</code></figcaption></figure>
 </div>
 
 <h3>Laptop</h3><div class="g">
-<figure><img src="JPG_fondo_scuro/14_laptop.jpg" alt="Laptop Module" loading="lazy" onerror="miss(this)"><figcaption><span class="m">Laptop</span><b>Laptop Module</b>Display 11,6″, tastiera, touchpad.</figcaption></figure>
-<figure><img src="JPG_fondo_scuro/15_laptop_alloggiamento_core.jpg" alt="Alloggiamento Core nel laptop" loading="lazy" onerror="miss(this)"><figcaption><span class="m">Laptop · Core</span><b>Alloggiamento dal fondo</b>Core estratto con la linguetta usata come leva.</figcaption></figure>
+<figure><img src="14_laptop.jpg" alt="Laptop Module" loading="lazy" onerror="miss(this)"><figcaption><span class="m">Laptop</span><b>Laptop Module</b>Display 11,6″, tastiera, touchpad.</figcaption></figure>
+<figure><img src="15_laptop_alloggiamento_core.jpg" alt="Alloggiamento Core nel laptop" loading="lazy" onerror="miss(this)"><figcaption><span class="m">Laptop · Core</span><b>Alloggiamento dal fondo</b>Core estratto con la linguetta usata come leva.</figcaption></figure>
 </div>
 
 <h3>Desktop Dock e Mini PC</h3><div class="g">
-<figure><img src="JPG_fondo_scuro/16_desktop_dock.jpg" alt="Desktop Dock" loading="lazy" onerror="miss(this)"><figcaption><span class="m">Desktop Dock</span><b>Dock con Core</b>Core a faccia in giù, retro e linguetta visibili; LED frontale.</figcaption></figure>
-<figure><img src="JPG_fondo_scuro/17_dock_porte.jpg" alt="Porte del dock" loading="lazy" onerror="miss(this)"><figcaption><span class="m">Desktop Dock</span><b>Pannello posteriore</b>USB-A ×2, HDMI ×2, Ethernet, USB-C PD; Core sollevato sopra la tasca.</figcaption></figure>
-<figure><img src="JPG_fondo_scuro/18_mini_pc.jpg" alt="Mini PC" loading="lazy" onerror="miss(this)"><figcaption><span class="m">Mini PC</span><b>Mini PC chiuso</b>Coperchio forato, feritoie laterali, accensione verde.</figcaption></figure>
-<figure><img src="JPG_fondo_scuro/19_mini_pc_aperto.jpg" alt="Mini PC aperto" loading="lazy" onerror="miss(this)"><figcaption><span class="m">Mini PC</span><b>Mini PC aperto</b>Coperchio con ventola sollevato, Core sopra la tasca, porte posteriori.</figcaption></figure>
+<figure><img src="16_desktop_dock.jpg" alt="Desktop Dock" loading="lazy" onerror="miss(this)"><figcaption><span class="m">Desktop Dock</span><b>Dock con Core</b>Core a faccia in giù, retro e linguetta visibili; LED frontale.</figcaption></figure>
+<figure><img src="17_dock_porte.jpg" alt="Porte del dock" loading="lazy" onerror="miss(this)"><figcaption><span class="m">Desktop Dock</span><b>Pannello posteriore</b>USB-A ×2, HDMI ×2, Ethernet, USB-C PD; Core sollevato sopra la tasca.</figcaption></figure>
+<figure><img src="18_mini_pc.jpg" alt="Mini PC" loading="lazy" onerror="miss(this)"><figcaption><span class="m">Mini PC</span><b>Mini PC chiuso</b>Coperchio forato, feritoie laterali, accensione verde.</figcaption></figure>
+<figure><img src="19_mini_pc_aperto.jpg" alt="Mini PC aperto" loading="lazy" onerror="miss(this)"><figcaption><span class="m">Mini PC</span><b>Mini PC aperto</b>Coperchio con ventola sollevato, Core sopra la tasca, porte posteriori.</figcaption></figure>
 </div>
 
 <h3>Tavola tecnica</h3><div class="g">
