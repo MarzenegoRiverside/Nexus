@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>NEXUS — Archivio di progetto · V1.1</title>
+<title>NEXUS V1.1 — Archivio di progetto</title>
 <meta name="description" content="Archivio visuale e tecnico del progetto NEXUS: computer modulare basato su Raspberry Pi Compute Module 5. Concept v1.0, revisione tecnica V1.1, dicembre 2026.">
 <style>
 :root{--bg:#0c0d0e;--bg2:#121415;--line:#23272a;--txt:#e9ecea;--mut:#8b928e;--acc:#5fb98a;--acc2:#1f4d38}
@@ -66,7 +66,7 @@ function miss(i){var s=i.getAttribute('src');if(s.indexOf('foto/')!==0){i.setAtt
 
 <div class="wrap">
 <div class="hero">
-<div class="eb">Archivio di progetto · Concept v1.0 · Revisione tecnica V1.1 · dicembre 2026</div>
+<div class="eb">Archivio di progetto · NEXUS V1.1 · dicembre 2026</div>
 <h1>NEXUS</h1>
 <div class="pay">ONE CORE. MULTIPLE FORMS.</div>
 <p>Ecosistema di computing modulare basato su Raspberry Pi Compute Module 5 (dalla revisione V1.1; il concept V1.0 usava il CM4). Un solo computer centrale, il <b>Core</b>, cambia forma agganciandosi a moduli fisici: smartphone/PDA, PDA con tastiera, laptop, desktop dock, mini PC.</p>
@@ -92,7 +92,7 @@ function miss(i){var s=i.getAttribute('src');if(s.indexOf('foto/')!==0){i.setAtt
 <div class="grid">
 <div class="card"><h3>Core Unit</h3><dl>
 <dt>Funzione</dt><dd>Il computer: unico elemento con CPU, memoria e dati.</dd>
-<dt>Componenti</dt><dd>CM5 Wireless 8 GB / 64 GB eMMC, mainboard per CM5 <span class="t td">da progettare</span>, cella Li-Po (~3.000 mAh <span class="t hy">ipotesi</span>, da rivalutare), PMIC/caricatore USB-C PD e boost 5 V <span class="t td">da progettare</span>.</dd>
+<dt>Componenti</dt><dd>CM5 Wireless 8 GB / 64 GB eMMC, mainboard per CM5 <span class="t td">da progettare</span>, cella Li-Po (~3.000 mAh <span class="t hy">ipotesi</span>, da rivalutare), PMIC/caricatore USB-C PD e convertitore 5 V <span class="t td">da progettare dopo le misure</span>.</dd>
 <dt>Collegamento</dt><dd>NEXUS Link (2×12 pad) sulla faccia frontale; 2× USB-C sui bordi.</dd>
 <dt>Fisico</dt><dd>76 × 152 × 8,5 mm (spessore da verificare con CM5), R8, nessun display; linguetta incernierata sul retro; tasti sul lato destro; slitta di blocco e LED sul bordo inferiore.</dd>
 <dt>Stato</dt><dd><span class="t hy">concept</span></dd></dl></div>
@@ -122,7 +122,7 @@ function miss(i){var s=i.getAttribute('src');if(s.indexOf('foto/')!==0){i.setAtt
 <dt>Stato</dt><dd><span class="t hy">concept</span></dd></dl></div>
 <div class="card"><h3>Desktop Dock</h3><dl>
 <dt>Funzione</dt><dd>Postazione da scrivania con monitor, tastiera e mouse esterni.</dd>
-<dt>Componenti</dt><dd>2× HDMI, Gigabit Ethernet RJ45, 2× USB-A, ingresso USB-C PD (deve fornire 5 V / 5 A al Core); pogo pin; LED. Instradamento dei segnali <span class="t td">da decidere</span>.</dd>
+<dt>Componenti</dt><dd>2× HDMI, Gigabit Ethernet RJ45, 2× USB-A, ingresso USB-C PD (potenza verso il Core da definire dopo le misure); pogo pin; LED. Instradamento dei segnali <span class="t td">da decidere</span>.</dd>
 <dt>Collegamento</dt><dd>Core appoggiato a faccia in giù in una tasca inclinata; retro esposto per dissipare; rimozione sollevando la linguetta.</dd>
 <dt>Fisico</dt><dd>186 × 104 mm, altezza 14 → 24 mm (cuneo).</dd>
 <dt>Stato</dt><dd><span class="t hy">concept</span></dd></dl></div>
@@ -193,7 +193,7 @@ function miss(i){var s=i.getAttribute('src');if(s.indexOf('foto/')!==0){i.setAtt
 <tr><td>RAM e storage</td><td>Configurazione proposta: CM5 Wireless, 8 GB LPDDR4-4267 con ECC, 64 GB eMMC. Codice d’ordine CM5108064 da verificare con il distributore.</td><td><span class="t ok">confermato</span></td></tr>
 <tr><td>Connettività</td><td>Wi-Fi 802.11 b/g/n/ac 2,4/5 GHz + Bluetooth 5.0/BLE (CM5 Wireless). Rete cellulare non prevista. Antenna dentro guscio in alluminio da progettare (finestra RF o antenna esterna).</td><td><span class="t hy">ipotesi</span></td></tr>
 <tr><td>Display</td><td>Phone: 6″ 18:9, area attiva 68,2 × 136,3 mm, touch, MIPI DSI fino a 4 lane (pannello con driver CM5 da selezionare). Laptop: 11,6″ 16:9 (interfaccia da definire).</td><td><span class="t hy">ipotesi</span></td></tr>
-<tr><td>Alimentazione e batteria</td><td>Ingresso del CM5: +5 V fino a 5 A (ufficiale). Cella Li-Po nel Core ~3.000 mAh (~11,1 Wh) da rivalutare: consumi CM5 superiori al CM4, non ancora misurati. Boost 5 V, PMIC + caricatore USB-C PD e fuel gauge da progettare; batteria aggiuntiva nel Laptop Module; Keyboard senza batteria.</td><td><span class="t hy">ipotesi</span></td></tr>
+<tr><td>Alimentazione e batteria</td><td>Ingresso del CM5: +5 V, alimentazione USB PD fino a 5 A (ufficiale). È un possibile budget dell’alimentazione del sistema, non il consumo costante del CM5: non si usa per dimensionare cella e convertitori. Tensioni, correnti e picchi da verificare nel Proof of Concept. Cella Li-Po nel Core ~3.000 mAh (~11,1 Wh) da rivalutare dopo le misure. Convertitore 5 V, PMIC + caricatore USB-C PD e fuel gauge da progettare; batteria aggiuntiva nel Laptop Module; Keyboard senza batteria.</td><td><span class="t hy">ipotesi</span></td></tr>
 <tr><td>Raffreddamento</td><td>Core passivo: dissipatore in grafite verso il guscio posteriore; il dissipatore ufficiale CM5 (12,7 mm) non entra nel Core. Dock: retro del Core esposto (sufficienza da verificare). Mini PC: ventola nel coperchio.</td><td><span class="t hy">ipotesi</span></td></tr>
 <tr><td>Connettori</td><td>Core: NEXUS Link 2×12 pad (passo 1,5 mm), USB-C #1 alimentazione/dati, USB-C #2 accessori/tastiera. Dock: 2× HDMI, RJ45, 2× USB-A, USB-C PD. Assegnazione delle interfacce CM5 a questi connettori da decidere.</td><td><span class="t hy">ipotesi</span></td></tr>
 <tr><td>Aggancio moduli</td><td>4 magneti N52 per interfaccia, 2 perni Ø2, 2 ganci superiori, slitta di blocco; tastiera: magneti + 2 perni. Linguetta inox 22 × 112 × 1 mm, cerniera a frizione 0–120°, tipico 68°.</td><td><span class="t hy">ipotesi</span></td></tr>
@@ -209,7 +209,7 @@ function miss(i){var s=i.getAttribute('src');if(s.indexOf('foto/')!==0){i.setAtt
 <div class="eb">05</div><h2>Module connection system</h2>
 <div class="grid">
 <div class="card"><h3>Connessioni dati</h3><p>NEXUS Link sulla faccia frontale del Core, unico standard per Phone, Laptop, Dock e Mini PC: pad piatti sul Core, pogo pin sui moduli. Segnali proposti: USB 2.0, MIPI DSI (Phone), CSI-2 (camera opzionale), I²C, I²S. La Keyboard usa invece un cavo USB-C (HID). <span class="t hy">ipotesi</span></p></div>
-<div class="card"><h3>Alimentazione</h3><p>Alimentazione bidirezionale sul NEXUS Link (il modulo può ricevere o fornire energia); ingresso USB-C PD su Core, Dock e Mini PC, che devono poter fornire 5 V / 5 A al CM5; la Keyboard è alimentata dal Core. <span class="t td">da progettare</span></p></div>
+<div class="card"><h3>Alimentazione</h3><p>Alimentazione bidirezionale sul NEXUS Link (il modulo può ricevere o fornire energia); ingresso USB-C PD su Core, Dock e Mini PC; potenza da fornire al Core da definire dopo le misure del Proof of Concept; la Keyboard è alimentata dal Core. <span class="t td">da progettare</span></p></div>
 <div class="card"><h3>Identificazione moduli</h3><p>ID del modulo letto via I²C e contatto di rilevamento presenza; sensore hall per la slitta di blocco. <span class="t hy">ipotesi</span></p></div>
 <div class="card"><h3>NEXUS Module Protocol (NMP)</h3><p><span class="t td">non definito</span> Nessun protocollo NMP è stato specificato in questa fase del progetto: formato dei messaggi, enumerazione e negoziazione delle funzioni restano da definire.</p></div>
 <div class="card"><h3>Vincoli da verificare</h3><p>Il CM5 offre più interfacce veloci (2× MIPI 4 lane, 2× USB 3.0, 2× HDMI, PCIe, GbE) di quante ne passino su 24 contatti: un DSI a 4 lane occupa da solo 10 linee. Opzioni da valutare: sottoinsiemi per famiglia di modulo, connettore aggiuntivo o ad alta densità per i moduli desk, bridge (es. dati via USB 3.0). Integrità di segnale a 5 Gbps e dei MIPI su pogo pin da provare. La PCIe Gen 2 x1 resta una sola.</p></div>
@@ -225,8 +225,8 @@ function miss(i){var s=i.getAttribute('src');if(s.indexOf('foto/')!==0){i.setAtt
 <tr><td>Display 6″</td><td>Pannello MIPI DSI con driver per CM5 non ancora selezionato.</td><td>Proporzioni e cornici del Phone da rivedere.</td><td>Selezione pannello e prova su CM5 IO Board: lane, driver, disponibilità nel tempo.</td></tr>
 <tr><td>Spessore Core</td><td>Modulo CM5 4,7 mm + connettori + carrier + gusci + interfaccia termica rispetto agli 8,5 mm previsti.</td><td>Core più spesso o layout interno da rivedere.</td><td>Stack-up CAD con componenti reali prima di confermare lo spessore.</td></tr>
 <tr><td>Carrier board</td><td>Da progettare per CM5; nessun progetto CM4 è riutilizzabile automaticamente.</td><td>Ritardi se si parte da ipotesi CM4.</td><td>Mainboard v0 sul riferimento CM5 IO Board.</td></tr>
-<tr><td>Termica</td><td>CM5 più caldo del CM4, solo dissipazione passiva in 8,5 mm; il dissipatore ufficiale CM5 non entra; tastiera agganciata sul retro fa da isolante.</td><td>Throttling, superfici calde.</td><td>Prove termiche su prototipo EVT.</td></tr>
-<tr><td>Energia</td><td>CM5 fino a 5 A @ 5 V da una cella a 3,7 V; ~11,1 Wh con 3.000 mAh; consumi CM5 non misurati.</td><td>Autonomia insufficiente; boost e cella sotto stress; vincoli di trasporto.</td><td>Misure di consumo del CM5108064 nei casi d’uso, scelta cella e boost, certificazione UN38.3.</td></tr>
+<tr><td>Termica</td><td>Potenza dissipata dal CM5 non misurata, solo dissipazione passiva in 8,5 mm; il dissipatore ufficiale CM5 non entra; tastiera agganciata sul retro fa da isolante.</td><td>Throttling, superfici calde.</td><td>Misure di temperatura nel Proof of Concept e su prototipo EVT.</td></tr>
+<tr><td>Energia</td><td>Consumi medi e di picco del CM5108064 non misurati; ~11,1 Wh con 3.000 mAh; 5 V / 5 A è solo un budget di alimentazione.</td><td>Autonomia non stimabile; cella o convertitore sottodimensionati; vincoli di trasporto.</td><td>Misura di tensioni, correnti e picchi nel Proof of Concept, poi scelta cella e convertitore; certificazione UN38.3.</td></tr>
 <tr><td>Spessore PDA</td><td>20,5 mm è al limite della tascabilità e cresce se cresce il Core.</td><td>Configurazione chiave poco portabile.</td><td>Definire un obiettivo di riduzione (pannello e switch più sottili).</td></tr>
 <tr><td>Switch tastiera</td><td>Ingombro 14 × 14,5 mm con passo 14,5 mm: margine nullo.</td><td>Layout non realizzabile così.</td><td>Validazione su campioni o revisione del layout.</td></tr>
 <tr><td>Linguetta</td><td>Coppia della cerniera, cicli di vita, rigidità della lamina da 1 mm.</td><td>Supporto instabile in landscape o usura.</td><td>Prove su prototipo stampato e poi in metallo.</td></tr>
@@ -234,7 +234,7 @@ function miss(i){var s=i.getAttribute('src');if(s.indexOf('foto/')!==0){i.setAtt
 <tr><td>Audio e radio</td><td>Posizione del codec audio I²S da decidere; antenna Wi-Fi/BT del CM5 dentro un guscio metallico.</td><td>Audio assente o ricezione degradata.</td><td>Decidere posizione del codec I²S (Core o Phone); progettare finestre RF o antenna esterna.</td></tr>
 <tr><td>Rete cellulare</td><td>Il CM5 non integra un modem.</td><td>Il Phone non telefona.</td><td>Valutare un modulo LTE/5G (sviluppo futuro).</td></tr>
 <tr><td>Laptop</td><td>Interfaccia del display 11,6″; gestione di due batterie.</td><td>Architettura del modulo da rivedere.</td><td>Approfondimento nella fase “Moduli desk”.</td></tr>
-<tr><td>Dock / Mini PC</td><td>USB 3.0 ora nativa sul CM5; restano una sola PCIe Gen 2 x1 (NVMe) e HDMI/Ethernet da instradare; devono fornire 5 V / 5 A al Core.</td><td>Porte ridotte o alimentazione instabile sotto carico.</td><td>Instradamento insieme alla scelta del NEXUS Link; progetto dello stadio di alimentazione.</td></tr>
+<tr><td>Dock / Mini PC</td><td>USB 3.0 ora nativa sul CM5; restano una sola PCIe Gen 2 x1 (NVMe) e HDMI/Ethernet da instradare; potenza verso il Core da definire.</td><td>Porte ridotte o alimentazione instabile sotto carico.</td><td>Instradamento insieme alla scelta del NEXUS Link; progetto dello stadio di alimentazione.</td></tr>
 <tr><td>Ciclo di vita modulo</td><td>Risolto in V1.1: CM5 in produzione fino ad almeno gennaio 2036.</td><td>—</td><td>Nessuno.</td></tr>
 <tr><td>Industrializzazione</td><td>Tolleranze CNC, costi, certificazioni CE / RED.</td><td>Costi e tempi di pre-serie.</td><td>Fase DVT.</td></tr>
 </table></div>
@@ -249,17 +249,17 @@ function miss(i){var s=i.getAttribute('src');if(s.indexOf('foto/')!==0){i.setAtt
 <tr><td>Architettura fisica</td><td>Concept v1.0, invariata in V1.1</td><td>Impronta comune 76 × 152 mm; crescita solo in spessore; Core senza display</td><td>Stack-up CM5 per confermare 8,5 mm; quote definitive</td></tr>
 <tr><td>Sistema di aggancio</td><td>Ipotesi progettuale</td><td>Magneti + perni + ganci + slitta; NEXUS Link sulla faccia frontale; Core a faccia in giù nei moduli desk</td><td>Prototipo meccanico e test</td></tr>
 <tr><td>Linguetta</td><td>Ipotesi progettuale</td><td>Lamina incernierata sul retro: supporto landscape, leva di estrazione, chiusa sotto la tastiera</td><td>Cerniera e lamina da validare</td></tr>
-<tr><td>Elettronica</td><td>Revisione V1.1 (solo specifica)</td><td>CM5 Wireless 8 GB / 64 GB eMMC come modulo di calcolo; carrier nuova per CM5</td><td>Mainboard per CM5, PMIC e boost 5 V, NEXUS Link, codec audio, antenna</td></tr>
+<tr><td>Elettronica</td><td>Revisione V1.1 (solo specifica)</td><td>CM5 Wireless 8 GB / 64 GB eMMC come modulo di calcolo; carrier nuova per CM5</td><td>Mainboard per CM5, PMIC e convertitore 5 V, NEXUS Link, codec audio, antenna</td></tr>
 <tr><td>Software</td><td>Non iniziato</td><td>—</td><td>Sistema operativo, driver, protocollo moduli</td></tr>
 <tr><td>Moduli desk</td><td>Concept v1.0</td><td>Laptop, Dock, Mini PC definiti come forme e porte</td><td>Progettazione dopo il PDA</td></tr>
 </table></div>
 <h3>Next steps</h3>
 <ol style="padding-left:20px">
-<li><b>Proof of concept CM5</b> — CM5 Wireless 8 GB / 64 GB su CM5 IO Board + display DSI 6″ + tastiera USB: driver display, touch e audio, misure di consumo e termiche. Gate: software, display e budget energetico validati.</li>
+<li><b>Proof of concept CM5</b> — CM5 Wireless 8 GB / 64 GB su CM5 IO Board + display DSI 6″ + tastiera USB: driver display, touch e audio, misure di consumo, temperature, tensioni, correnti e picchi. Gate: software, display e budget energetico validati.</li>
 <li><b>Stack-up e prototipo meccanico</b> — CAD con CM5 e connettori reali per confermare lo spessore del Core; gusci stampati in 3D; test magneti, perni, slitta, linguetta. Gate: spessore confermato, aggancio affidabile.</li>
-<li><b>Mainboard v0 + NEXUS Link</b> — carrier per CM5, PMIC, boost 5 V, scelta architettura del Link, prove di integrità di segnale (MIPI, USB 3.0). Gate: Link funzionante.</li>
+<li><b>Mainboard v0 + NEXUS Link</b> — carrier per CM5, PMIC, convertitore 5 V dimensionato sulle misure, scelta architettura del Link, prove di integrità di segnale (MIPI, USB 3.0). Gate: Link funzionante.</li>
 <li><b>EVT portatile</b> — Core + Phone + Keyboard completi; prove termiche, autonomia, caduta. Gate: PDA utilizzabile.</li>
-<li><b>Moduli desk</b> — Desktop Dock → Mini PC → Laptop, con alimentazione 5 V / 5 A verso il Core. Gate: ecosistema completo.</li>
+<li><b>Moduli desk</b> — Desktop Dock → Mini PC → Laptop, con alimentazione verso il Core dimensionata sulle misure. Gate: ecosistema completo.</li>
 <li><b>DVT</b> — gusci CNC in alluminio, costi, certificazioni CE / RED. Gate: pronto per pre-serie.</li>
 </ol>
 <p class="mut" style="margin-top:10px">La roadmap indica la sequenza, non le date.</p>
@@ -279,7 +279,7 @@ function miss(i){var s=i.getAttribute('src');if(s.indexOf('foto/')!==0){i.setAtt
 </div>
 </section>
 
-<footer>NEXUS · Product concept v1.0 · Revisione tecnica V1.1 · 01.12.2026 · Tutte le quote e le specifiche non confermate sono ipotesi di progetto, non per produzione.</footer>
+<footer>NEXUS V1.1 · 01.12.2026 · Tutte le quote e le specifiche non confermate sono ipotesi di progetto, non per produzione.</footer>
 </div>
 
 <div id="lb"><img alt=""><p></p></div>
